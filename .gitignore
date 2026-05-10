@@ -1,0 +1,6 @@
+eastmoney_guba_crawler/output/
+eastmoney_guba_crawler/logs/
+eastmoney_guba_crawler/.tmp/
+eastmoney_guba_crawler/.pw-browsers/
+eastmoney_guba_crawler/__pycache__/
+eastmoney_guba_crawler/*.pyc
